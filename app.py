@@ -1,6 +1,6 @@
 import streamlit as st
 import pandas as pd
-st.title("My First Streamlit App")
+st.title("Updated streamlit app")
 data = {
 "Name": ["Alice", "Bob", "Charlie"],
 "Score": [85, 92, 78],
